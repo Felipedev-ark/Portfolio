@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,600;1,600&display=swap'); /*essa é a importação das fontes que usamos nesse código, importamos do google fonts. */
+
+ :root { /*usamos variaves para mudar uma coisa comum de uma só vez em todo o código */
+    
+    --cor-primaria: #000000;  /*essa é a variavel da cor primaria do meu site */
+    --cor-secundaria: #F6F6F6;  /*essa é a variavel da cor secundaria do meu site */
+    --cor-terciaria: #22D4FD;  /*essa é a variavel da cor terciaria do meu site */
+    --cor-hover: #272727;  /*essa é a variavel da cor de hover do meu site */
+
+}   /*para colocar a variavel em funcionamento escrevemos " var(o nome da variavel) no lugar onde normalmente estaria a cor, facilitando mudanças no código, lembrando que podemos colocar variaveis para quase tudo no css incluindo fontes, tamanho da fonte, peso da fonte, etc." */
+
+* { /*usamos esse código para redefinir o margin e o padding que o navegador coloca no site por padrão, usar esse código é considerado uma boa prática e facilita na hora de programar. */
+    
+    margin: 0; /*código para redefinir o margin */
+    padding: 0; /*codigo para redefinir o padding */
+
+}
+
+body {
+    
+    box-sizing: border-box; /*usamos esse código para evitar que todo os 'filhos' da tag body saia para fora dela, evitando dor de cabeça desnecessaria.*/
+    background-color: var(--cor-primaria); /*esse código muda a cor de fundo do body, esse 'var(--cor-primaria) é o nome da variavel. */
+    color: var(--cor-secundaria); /*esse código muda a cor de todos os textos que estão dentro do body. */
+
+}
+
+.cabecalho {
+    
+    padding: 2% 0% 0% 12%;  /*usamos esse código para deslocar o menu para onde queremos sendo o 2% o espaçamento do topo da pagina, o primeiro 0% o espaçamento da direita, o segundo 0% o espaçamento de baixo e o 12% o espaçamento da esquerda. */
+
+}
+
+.cabecalho__menu {
+    
+    display: flex;  /*usamos o display: flex na tag 'pai' se quisermos que funcione para as tags 'filhos', essa tag colocar todas as tags/section/etc lado a lado, podemos mudar a direção usando outro código que comentarei em breve. */
+    gap: 80px; /*usamos o gap para definir uma distancia padrão entre os objetos da tag/section/etc 'filhos'. */
+
+}
+
+.cabecalho__menu__link {
+    
+    font-family: "Montserrat", sans-serif;  /*esse é o código de uma das fontes que importamos do google fonts, o proprio google fonts disponibiliza o código de importação e esse codigo para colocarmos a fonte no texto que queremos. */
+    font-size: 1.5rem; /*usamos esse codigo para mudar o tamanho da fonte, podemos saber o tamanho da fonte pelo figma. */
+    font-weight: 600;  /*esse codigo altera o peso da fonte, quanto maior o peso da fonte mais perto do negrito o texto vai estar. */
+    color: var(--cor-terciaria);  /*usamos esse código para mudar a cor do texto. */
+    text-decoration: none; /*usamos esse código para tirar as decorações que o navegador coloca por padrão nos textos ex: a linha que fica em baixo do links. */
+
+}
+
+.apresentacao {
+    
+    padding: 10% 12%;  /*usamos esse código para definir a margin */
+    display: flex;  /*usamos o display: flex na tag 'pai' se quisermos que funcione para as tags 'filhos', essa tag colocar todas as tags/section/etc lado a lado, podemos mudar a direção usando outro código que comentarei em breve. */
+    align-items: center;  /*usamos esse código para alinha todos os itens que estão dentro dessa classe para o centro */
+    justify-content: space-between;  /*quando usada com flexbox, distribui os itens flexíveis dentro de um contêiner ao longo do eixo principal, colocando o máximo de espaço possível entre eles */
+    gap: 82px;
+
+}
+
+.apresentacao__conteudo {
+    
+    width: 50%;  /*defini a largura */
+    display: flex;  /*usamos o display: flex na tag 'pai' se quisermos que funcione para as tags 'filhos', essa tag colocar todas as tags/section/etc lado a lado, podemos mudar a direção usando outro código que comentarei em breve. */
+    flex-direction: column;  /*esse código defini a direção para qual o display flex estará direcionada, nesse caso não sera na horizontal e sim na vertical. */
+    gap: 40px;  /*usamos o gap para definir uma distancia padrão entre os objetos da tag/section/etc "filho' */
+
+}
+
+.apresentacao__conteudo__titulo {
+    
+    font-size: 2.25rem;  /*usamos esse codigo para mudar o tamanho da fonte, podemos saber o tamanho da fonte pelo figma. */
+    font-family: "Krona One", sans-serif;  /*esse é o código de uma das fontes que importamos do google fonts, o proprio google fonts disponibiliza o código de importação e esse codigo para colocarmos a fonte no texto que queremos. */
+
+}
+
+.titulo-destaque {
+    
+    color: var(--cor-terciaria);  /*usamos esse código para mudar a cor do texto. */
+
+}
+
+.apresentacao__conteudo__texto {
+    
+    font-size: 1.5rem;  /*usamos esse codigo para mudar o tamanho da fonte, podemos saber o tamanho da fonte pelo figma. */
+    font-family: "Montserrat", sans-serif;  /*esse é o código de uma das fontes que importamos do google fonts, o proprio google fonts disponibiliza o código de importação e esse codigo para colocarmos a fonte no texto que queremos. */
+
+}
+
+.apresentacao__links {
+    
+    display: flex;  /*usamos o display: flex na tag 'pai' se quisermos que funcione para as tags 'filhos', essa tag colocar todas as tags/section/etc lado a lado, podemos mudar a direção usando outro código que comentarei em breve. */
+    justify-content: space-between;  /*quando usada com flexbox, distribui os itens flexíveis dentro de um contêiner ao longo do eixo principal, colocando o máximo de espaço possível entre eles */
+    flex-direction: column;  /*esse código defini a direção para qual o display flex estará direcionada, nesse caso não sera na horizontal e sim na vertical. */
+    align-items: center;  /*usamos esse código para alinha todos os itens que estão dentro dessa classe para o centro */
+    gap: 32px;  /*usamos o gap para definir uma distancia padrão entre os objetos da tag/section/etc "filho' */
+
+}
+
+.apresentacao__links__subtitulo {
+    
+    font-family: "Krona One", sans-serif;  /*esse é o código de uma das fontes que importamos do google fonts, o proprio google fonts disponibiliza o código de importação e esse codigo para colocarmos a fonte no texto que queremos. */
+    font-size: 1.5rem;  /*usamos esse codigo para mudar o tamanho da fonte, podemos saber o tamanho da fonte pelo figma. */
+    font-weight: 400;  /*esse codigo altera o peso da fonte, quanto maior o peso da fonte mais perto do negrito o texto vai estar. */
+
+}
+
+.apresentacao__links__link {
+   
+    display: flex;  /*usamos o display: flex na tag 'pai' se quisermos que funcione para as tags 'filhos', essa tag colocar todas as tags/section/etc lado a lado, podemos mudar a direção usando outro código que comentarei em breve. */
+    justify-content: center;  /*centraliza os itens de um contêiner flexível ao longo do eixo principal (normalmente horizontal, mas definido pela propriedade flex-direction). Isso significa que todos os elementos filhos do contêiner flexível serão movidos para o centro, tanto horizontalmente quanto verticalmente, se o flex-direction estiver definido como column.  */
+    gap: 16px;  /*usamos o gap para definir uma distancia padrão entre os objetos da tag/section/etc "filho' */
+    width: 50%;  /*defini a largura */
+    text-align: center;  /*faz o texto ri para o centro */
+    border-radius: 8px;  /*defini a curvatura da borda de um botão, por exemplo. */
+    font-size: 1.5rem;  /*usamos esse codigo para mudar o tamanho da fonte, podemos saber o tamanho da fonte pelo figma. */
+    font-weight: 600;  /*esse codigo altera o peso da fonte, quanto maior o peso da fonte mais perto do negrito o texto vai estar. */
+    padding: 21.5px 0;  /*defini o padding */
+    text-decoration: none; /*usamos esse código para tirar as decorações que o navegador coloca por padrão nos textos ex: a linha que fica em baixo do links. */
+    color: var(--cor-secundaria);  /*usamos esse código para mudar a cor do texto. */
+    font-family: "Montserrat", sans-serif;  /*esse é o código de uma das fontes que importamos do google fonts, o proprio google fonts disponibiliza o código de importação e esse codigo para colocarmos a fonte no texto que queremos. */
+    border: 2px solid var(--cor-terciaria);  /* defini a expessura da borda, o tipo e a cor, respectivamente */
+
+}
+
+.apresentacao__links__link:hover {
+    
+    background-color: var(--cor-hover);  /*defini a cor de fundo */
+
+}
+
+.apresentacao__imagem {
+    width: 50%;
+}
+
+.rodape {
+    
+    background-color: var(--cor-terciaria);  /*defini a cor de fundo */
+    color: var(--cor-primaria);  /*usamos esse código para mudar a cor do texto. */
+    padding: 23.64px;  /*defini o padding */
+    text-align: center;  /*faz o texto ir para o centro */
+    font-family: "Montserrat", sans-serif;  /*esse é o código de uma das fontes que importamos do google fonts, o proprio google fonts disponibiliza o código de importação e esse codigo para colocarmos a fonte no texto que queremos. */
+    font-size: 1.5rem;  /*usamos esse codigo para mudar o tamanho da fonte, podemos saber o tamanho da fonte pelo figma. */
+
+}
+
+@media (max-width: 1200px) {
+    .apresentacao {
+        flex-direction: column-reverse;
+    }
+
+    .cabecalho {
+        padding: 12% 0 0 0;
+    }
+
+    .cabecalho__menu {
+        justify-content: center;
+    }
+
+    .apresentacao__conteudo {
+        width: auto;
+    }
+}
